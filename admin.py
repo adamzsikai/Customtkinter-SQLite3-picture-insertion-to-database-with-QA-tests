@@ -3,7 +3,7 @@ import customtkinter as ctk
 from tkinter import filedialog
 import time
 
-ctk.set_appearance_mode("dark")
+ctk.set_appearance_mode("light")
 ctk.set_default_color_theme("blue")
 
 
